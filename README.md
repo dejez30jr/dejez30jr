@@ -1,7 +1,7 @@
-<h1 align="center">Hi 👋, I'm Deris Hanggoro</h1>
+%.<h1 align="center">Hi 👋, I'm Deris Hanggoro</h1>
 
 <h3 align="center">
-Fullstack Web Developer from Indonesia 🇮🇩
+Fullstack Web Developer from Indonesia 🇮🇩 1.
 </h3>
 
 <p align="center">
@@ -24,14 +24,14 @@ Fullstack Web Developer from Indonesia 🇮🇩
 
 💻 As a web developer, I have experience and expertise in front-end, back-end development, and interface design (UI/UX). I focus on creating effective, neat, responsive, and user-friendly digital solutions.
 
-⚡ Laravel • PHP • Vue.js • MySQL
+⚡ Laravel • Next.js • React • PHP • Vue.js • MySQL
 
 ---
 
 # 🛠 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,vue,bootstrap,tailwind,git,github,vscode,figma" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,nextjs,react,mysql,html,css,js,vue,bootstrap,tailwind,git,github,vscode,figma" />
 </p>
 
 ---

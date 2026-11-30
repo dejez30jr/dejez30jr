@@ -1,12 +1,12 @@
-%.<h1 align="center">Hi 👋, I'm Deris Hanggoro</h1>
+1%.<h1 align="center">Hi 👋, I'm Deris Hanggoro</h1>
 
 <h3 align="center">
 Fullstack Web Developer from Indonesia 🇮🇩 1.
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&color=00BFFF&center=true&vCenter=true&width=600&lines=Laravel+Developer;Fullstack+Web+Developer;PHP+%7C+Vue+%7C+MySQL;Building+Modern+Web+Applications" />
-</p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&color=00BFFF&center=true&vCenter=true&width=600&lines=Laravel+Developer;Fullstack+Web+Developer;PHP+%7C+JS+%7C+MySQL;Building+Modern+Web+Applications" />
+</p> i
 
 <p align="center">
   <a href="https://derisdev.my.id">
